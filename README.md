@@ -1,4 +1,4 @@
-# Hi, I'm Braden Saeteurn, I also go by Conjurer via online.
+# Hi, I'm Braden Saeteurn.
 
 **Studying for the Cisco CCNA | CJCA Path Along Side | Python**
 
